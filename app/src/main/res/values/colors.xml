@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Violeta (según imagen) -->
+    <color name="primaryColor">#9C27B0</color>
+    <color name="primaryVariant">#7B1FA2</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <!-- Fondo y Superficies -->
+    <color name="backgroundColor">#FFFFFF</color>
+    <color name="surfaceColor">#F3F4F6</color>
+    
+    <!-- Texto -->
+    <color name="textPrimary">#1F2937</color>
+    <color name="textSecondary">#6B7280</color>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

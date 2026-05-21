@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/LoginFragment">
+
+    <fragment
+        android:id="@+id/LoginFragment"
+        android:name="com.cesar.proyectomovil.LoginFragment"
+        android:label="Iniciar Sesión"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_LoginFragment_to_HomeFragment"
+            app:destination="@id/HomeFragment"
+            app:popUpTo="@id/LoginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_LoginFragment_to_DoctorDashboardFragment"
+            app:destination="@id/DoctorDashboardFragment"
+            app:popUpTo="@id/LoginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_LoginFragment_to_RegisterFragment"
+            app:destination="@id/RegisterFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/RegisterFragment"
+        android:name="com.cesar.proyectomovil.RegisterFragment"
+        android:label="Registro"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/HomeFragment"
+        android:name="com.cesar.proyectomovil.HomeFragment"
+        android:label="Inicio"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_HomeFragment_to_PatientDashboardFragment"
+            app:destination="@id/PatientDashboardFragment" />
+        <action
+            android:id="@+id/action_HomeFragment_to_AgendarCitaFragment"
+            app:destination="@id/AgendarCitaFragment" />
+        <action
+            android:id="@+id/action_HomeFragment_to_HistorialFragment"
+            app:destination="@id/HistorialFragment" />
+        <action
+            android:id="@+id/action_HomeFragment_to_LoginFragment"
+            app:destination="@id/LoginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/AgendarCitaFragment"
+        android:name="com.cesar.proyectomovil.AgendarCitaFragment"
+        android:label="Agendar Cita"
+        tools:layout="@layout/fragment_agendar_cita" />
+
+    <fragment
+        android:id="@+id/PatientDashboardFragment"
+        android:name="com.cesar.proyectomovil.PatientDashboardFragment"
+        android:label="Mis Citas"
+        tools:layout="@layout/fragment_patient_dashboard">
+        <action
+            android:id="@+id/action_PatientDashboardFragment_to_LoginFragment"
+            app:destination="@id/LoginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/HistorialFragment"
+        android:name="com.cesar.proyectomovil.HistorialFragment"
+        android:label="Historial"
+        tools:layout="@layout/fragment_historial" />
+
+    <fragment
+        android:id="@+id/DoctorDashboardFragment"
+        android:name="com.cesar.proyectomovil.DoctorDashboardFragment"
+        android:label="Panel de Doctor"
+        tools:layout="@layout/fragment_doctor_dashboard">
+        <action
+            android:id="@+id/action_DoctorDashboardFragment_to_LoginFragment"
+            app:destination="@id/LoginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+</navigation>
